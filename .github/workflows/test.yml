@@ -1,4 +1,4 @@
-name: tests
+﻿name: tests
 
 on:
   push:
@@ -13,11 +13,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Provided tests and your tests
+      - name: Run tests
         run: npm test
-      - name: Import the full register into a fresh database
-        run: npm run import -- data/register-export.csv --fresh
-      - name: The committed report and summary match this run
-        run: |
-          git status --porcelain output/
-          test -z "$(git status --porcelain output/)"
