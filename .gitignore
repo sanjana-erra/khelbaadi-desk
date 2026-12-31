@@ -3,3 +3,8 @@ node_modules/
 *.db-wal
 *.db-shm
 .env
+
+data/*.csv
+!data/register-sample.csv
+!data/register-sample.expected.csv
+output/
